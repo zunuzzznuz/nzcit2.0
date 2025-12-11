@@ -1,0 +1,30 @@
+sudo xbps-install -S gcc g++ make git steam
+
+manage > properties > betas > beta participation > csgo_legacy 
+
+manage > properties > compatibility > ceklist force > steam linux runtime 3.0 (sniper) 
+
+install 
+
+game > add non steam > csgo.sh
+
+cth: /home/nuz/.steam/steam/steamapps/common/Counter-Strike Global Offensive/csgo.sh
+
+add steam library
+
+manage > properties > compatibility > ceklist force > steam linux runtime 1.0 (scout) 
+
+manage > properties > shortcut >  launch options > -steam 
+
+folder nzcit2.0 > ceesgo
+
+make
+
+./utama
+
+chmod +x suntik.sh cabut.sh
+
+./suntik.sh
+
+./cabut.sh
+

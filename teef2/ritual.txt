@@ -1,0 +1,6 @@
+buka console
+sv_pure 0
+map tr_dustbowl
+
+buka console lagi
+map tr_dustbowl 
